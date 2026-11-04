@@ -1,5 +1,6 @@
-<h1 align="center">Hi, I'm Alishbah Umar 👋</h1>
-<h3 align="center">Software Engineering Student · Frontend Developer · UI/UX Designer</h3>
+# Hi, I'm Alishbah Umar 👋
+
+<h3 align="center">Software Engineering Student · Frontend Developer · Mobile Application Developer · UI/UX Designer</h3>
 
 <p align="center">
 Turning coffee into clean code ☕ | Debugging is my cardio 🛠️ | I build. I break. I learn. I repeat.
@@ -15,45 +16,58 @@ Turning coffee into clean code ☕ | Debugging is my cardio 🛠️ | I build. I
 
 ### 🚀 About Me
 
-- 🎓 Software Engineering student based in Islamabad/Rawalpindi, Pakistan
-- 💻 Building at the edge of code and design
-- 🌱 Open to Software Engineering, Frontend Development and UI/UX internship or entry-level roles
+- 🎓 Software Engineering student based in Islamabad/Rawalpindi, Pakistan.
+- 💻 Exploring the intersection of software development and creative design.
+- 🌐 Frontend Developer passionate about building responsive web experiences.
+- 📱 Mobile Application Developer focused on creating user-friendly mobile apps.
+- 🎨 UI/UX Designer passionate about intuitive and engaging interfaces.
+- 🌱 Open to Software Engineering, Frontend Development, Mobile App Development and UI/UX opportunities.
 - 📫 Reach me at **hafizaalishba.umar@gmail.com**
 
 ---
 
 ### 🛠️ Skills & Tools
 
-**Languages & Frameworks**
+**Programming Languages & Web Development**
+
 ![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-**Design & Tools**
+**Mobile Application Development**
+
+![React Native](https://img.shields.io/badge/-React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+
+**UI/UX Design & Tools**
+
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Balsamiq](https://img.shields.io/badge/-Balsamiq-793CB9?style=flat-square)
 ![Miro](https://img.shields.io/badge/-Miro-050038?style=flat-square&logo=miro&logoColor=white)
-![NetBeans](https://img.shields.io/badge/-NetBeans-1B6AC6?style=flat-square&logo=apache-netbeans-ide&logoColor=white)
+![NetBeans](https://img.shields.io/badge/-NetBeans-1B6AC1?style=flat-square&logo=apache-netbeans-ide&logoColor=white)
 
 ---
 
 ### 📌 Featured Projects
 
-| Project | Description | Tech |
+| Project | Description | Tech Stack |
 |---|---|---|
-| **SafeX Website Redesign & Student Portal** | Full platform redesign plus dedicated Student & Internship Portals, focused on navigation and accessibility | Figma, Balsamiq, Miro |
-| **SkillNova AI — Learning Platform** | AI-powered learning platform with a premium UI and interactive sections | HTML, CSS, Tailwind |
+| **Bean & Brew ☕** | Coffee ordering mobile app with product categories, shopping cart and premium dark chocolate UI | React Native, Expo, JavaScript |
+| **SafeX Website Redesign & Student Portal** | Platform redesign with dedicated Student & Internship Portals, focused on navigation and accessibility | Figma, Balsamiq, Miro |
+| **SkillNova AI — Learning Platform** | AI-powered learning platform with premium UI and interactive sections | HTML, CSS, Tailwind |
 | **Cartify — Smart Shopping App** | Complete e-commerce app flow from onboarding to checkout | Figma, Balsamiq |
-| **Cinema Management System** | Desktop app for scheduling, ticket booking and payments with OOP design | Java, MySQL |
+| **Cinema Management System** | Desktop application for scheduling, ticket booking and payments using OOP | Java, MySQL |
 | **AI Study Assistant Chatbot** | Conversational assistant guiding students through study plans | Java, AI APIs |
 
-🔗 See the full project list on my **[Portfolio](https://relaxed-shortbread-c397d3.netlify.app)**
+🔗 Explore more projects on my **[Portfolio](https://relaxed-shortbread-c397d3.netlify.app)**
 
 ---
 
@@ -70,4 +84,6 @@ Turning coffee into clean code ☕ | Debugging is my cardio 🛠️ | I build. I
 
 ---
 
-<p align="center"><i>Thanks for stopping by — let's build something great together! 🚀</i></p>
+<p align="center">
+  <i>Thanks for stopping by — let's build something great together! 🚀</i>
+</p>
